@@ -17,6 +17,6 @@ preuves/                    Captures d'ecran
 minikube start --driver=docker --cpus=2 --memory=3000
 kubectl apply -f namespace.yaml
 kubectl apply -f k8s/nginx-deployment.yaml -f k8s/nginx-service.yaml
-kubectl port-forward service/nginx-service 8080:80 -n devops-s4
+kubectl port-forward service/nginx-service 8081:80 -n devops-s4   # 8080 occupe par un service Oracle local
 ```
-Voir `RUN_MOI.ps1` pour le deroule complet et `docs/runbook.md` pour le detail et le diagnostic.
+Voir `docs/runbook.md` pour le déroulé complet (toutes les étapes A1 à A15) et le diagnostic des incidents rencontrés.
